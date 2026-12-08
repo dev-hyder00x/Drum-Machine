@@ -13,11 +13,3 @@ for (let i = 0; i < buttons.length; i++) {
     playAudio(audios[i])
   });
 }
-
-document.addEventListener("keydown", (event) => {
-  const key = event.key.toUpperCase();
-  const audio = document.getElementById(key);
-  if(audio){
-    playAudio(audio);
-  }
-})
